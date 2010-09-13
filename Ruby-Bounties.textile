@@ -323,4 +323,8 @@ h3. windows native installer
 
 Something that can package up a ruby installation and make it fit for windows consumption.  Like a setup.exe file or what not, one click installer.
 
+hints: the InnoSetup of rubyInstaller, or the ruby-ified setup of "http://www.osk.3web.ne.jp/~nyasu/vruby/vrproject-e.html":visualuruby
+
 $100 rdp
+
+h3. Github wiki
