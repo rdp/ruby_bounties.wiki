@@ -1,10 +1,10 @@
-Welcome to the ruby_bounties list!
+Welcome to a ruby bounties list!
 
-This is a list of projects that want to get done, but with a cash reward.  Place here any projects you wish to put a bounty on, in case someone out there would like to work on them but wouldn't be motivated enough without a little cash reward.  If there's one you're interested in that's already listed that you'd like to help ful, feel free to list yourself as a contributor with an amount (like +$amount github_user_name).
+This is a list of projects that want to get done, but with a cash reward.  Place here any projects you wish to put a bounty on or look for one to work on.  If there's one you're interested in seeing completed that's already listed that you'd like to help, feel free to list yourself as an additional contributor with an amount (like +$amount github_user_name).
 
 If you  want to work on one of these then please file an issue for it first, to start a discussion and collaborate with others if any exist.
 
-Note that users can also submit these ideas as Google Summer of Code projects, if they wish--these are open ideas, anyway.
+Note that users can also submit these ideas as Google Summer of Code projects, if they wish--these are open ideas, no copyright.
 
 h3. MRI Half threaded GC
 
@@ -20,11 +20,11 @@ h3. implement 2K block size for the GC in the 1.8.x branch
 Currently the 1.9 branch uses a slightly more "RAM friendly" heap block sizes of 2K.  This project would backport that to the 1.8.x branch, and submit a patch to core.
 Difficulty: medium
 Amount:
-$100 rdp
+$75 rdp
 
 h3. create a JIT interpreter for Ruby
 
-One that totally rocks, a la ludicrous (with backtraces and everything).  Could be with jruby, Rubinius, whatever, as long as it runs at near native speed, and is rails compatible.
+One that totally rocks, a la ludicrous (with full backtraces and everything).  Could be with jruby, Rubinius, whatever, as long as it runs at near native speed, and is rails compatible.
 
 Note: you can assume that at some point the users call a "concretize" method, and after that point they will no longer be defining methods which override previously defined methods of the same name.  That much you can assume.
 
@@ -33,7 +33,7 @@ You can also have "lesser" backtraces, a la c-style backtraces or what not, if t
 Needs to blow 1.9 out of the water speed wise and run rails much faster.
 
 Amount:
-$1500 rdp
+$1400 rdp
 
 Hint: ruby2cext might be able to be retrofitted to fit (see comments at top of ) http://github.com/rdp/ruby2cext/blob/2f392292dc858aeaaffef4698561ea2e2e966c61/lib/ruby2cext/plugins/cache_call.rb
 
@@ -67,7 +67,7 @@ method_line_ 1= "def go\n  32\n end" # some kind of comment here
 block_line_2 = "{}"
 </code></pre>
 
-thus allowing you to use source_location to easily parse it.
+thus allowing you to use this plus # source_location to easily retrieve method/proc sources.
 
 h3. Method inliner
 
@@ -89,23 +89,19 @@ see "this ticket":http://github.com/mislav/hanna/issues/#issue/10
 
 amount: $35
 
-h3. fix some bugs in rdoc
-
-"bug 1":http://rubyforge.org/tracker/index.php?func=detail&aid=27162&group_id=627&atid=2472 
-amount: $20
-
-"bug 2":http://rubyforge.org/tracker/index.php?func=detail&aid=26269&group_id=627&atid=2472
-amount: $20
-
 h3. bring ruby2cext up to 1.9 spec
 
 It needs some serious love.  Bring it up to 1.9 spec for normal code...including plugins.
 
-$500
+$450
 
 h3. fix some ruby2cext bugs
 
-$50 a piece. "1":http://github.com/rdp/ruby2cext/issues#issue/1 "2":http://github.com/rdp/ruby2cext/issues#issue/2
+$50 a piece. "1":http://github.com/rdp/crystalizer/issues#issue/1
+
+$50 "2":http://github.com/rdp/crystalizer/issues#issue/2
+
+$30 "3":http://github.com/rdp/crystalizer/issues#issue/5
 
 h3. update the ruby core rdocs to use new rdoc syntax.
 
@@ -113,7 +109,7 @@ It appears that the ruby core's rdocs work great with the rdoc from 2004, but no
 
 Bounty: $200
 
-h3. update gems to be ruby 1.9 friendly:
+h3. update these gems to be ruby 1.9 friendly:
 
 ruby-serialport for windows win32console ruby-snarl
 
@@ -135,12 +131,12 @@ Patch the latest REE (187) to include this GCD "patch":http://blade.nagaokaut.ac
 
 $20
 
-h3. Make a ruby pre-processor that can rewrite easily, a la
+h3. Make a ruby pre-processor that can rewrite elegantly
 
 @n.times { a = something}@
 
 can be rewritten to @a = 0; while(a < 1000); a_internal = something; ; end@ (that's faster)
-But it needs to be able to handle arbitrary expressions.
+But it needs to be able to handle arbitrary expressions/regex, etc.
 
 h3. mod_rails with jruby
 
