@@ -160,6 +160,7 @@ $50 headius
 +$25 rdp
 +$50 Serabe
 +$100 dje
++$25 tarcieri
 
 h3. java inline for MRI
 
