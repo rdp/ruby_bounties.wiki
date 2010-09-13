@@ -277,3 +277,16 @@ h3. A ruby wrapper to the libevent HTTP driver.
 libevent has its own (super fast) HTTP system.  This is for a Rack interface into that, whatever that might mean.  Extra credit if it can do both normal threaded ruby for output, as well as fibered stuff.
 
 $150 rdp
+
+h3. A python-like loader for Ruby.
+
+In a bit of Python envy, Python puts each file as a separate namespace, so that it doesn't by default add any classes to the global namespace, they're instead associated with a filename, really.  Implement something like that for ruby (active_support, for example, is a loader like this).
+
+<pre>
+use_singleton IO.method(:select)
+IO = BuiltIn::IO
+import('lib/some_class' :SomeClass)
+</pre>
+Something like that.
+
+$150 rdp
