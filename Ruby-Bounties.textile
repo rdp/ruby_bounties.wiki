@@ -14,10 +14,9 @@ Sell off criteria:  should show faster ruby benchmark times if run on a dual-cor
 
 Boehm might work.
 
-Amount: 
+Amount:
 $350 rdp threaded
 $450 rdp boehm
-
 
 h3. implement 2K block size for the GC in the 1.8.x branch
 
@@ -50,21 +49,7 @@ see "this ticket":http://github.com/mislav/hanna/issues/#issue/10
 
 amount: $35 rdp
 
-h3. fix some ruby2cext issues
-
-$40 "1":http://github.com/rdp/crystalizer/issues#issue/1 fix a yield error
-
-"$50":http://github.com/rdp/crystalizer/issues/#issue/23 rubinius compat
-
-"$150":http://github.com/rdp/crystalizer/issues/#issue/23 1.9 compat
-
-"$75":http://github.com/rdp/crystalizer/issues/issue/24 use right arity
-
-"$75":http://github.com/rdp/crystalizer/issues/issue/25 speed up cache_call
-
-(all rdp)
-
-h3. update the ruby core rdocs to use new rdoc syntax.
+h3. update all ruby core files to use new rdoc syntax.
 
 It appears that the ruby core's rdocs work great with the rdoc from 2004, but not with the latest rdoc, bundled with trunk.  Update all the various classes' rdocs so that all their rdoc's appear when run with the latest rdoc. "ref:"http://www.ruby-forum.com/topic/196970#new
 
@@ -80,15 +65,21 @@ Come up with patches for a few ruby core items
 
 GC "getters+setters":http://redmine.ruby-lang.org/issues/show/1047 -- make a patch to be able to modify GC_MALLOC_LIMIT and whatever other constants are in gc.c that are useful.  Test the effects with ruby-benchmark-suite to make sure it doesn't actually slow things down.
 
+$40 rdp
+
 GC: test if "this patch":http://redmine.ruby-lang.org/issues/show/641 makes the tests in ruby benchmark suite faster or slower.
 
-GC::Profiler "new method":http://redmine.ruby-lang.org/issues/show/2480
+$25 rdp
 
-fix a mutex "bug":http://redmine.ruby-lang.org/issues/show/2394 ($40)
+GC::Profiler add a "new method":http://redmine.ruby-lang.org/issues/show/2480
+
+$25 rdp
 
 fix "gethostbyname":http://redmine.ruby-lang.org/issues/show/2319 in doze
 
-$25 each (rdp)
+$25 rdp
+
+fix "ascii slowdown":http://redmine.ruby-lang.org/issues/show/1332 in doze $100 rdp
 
 h3. Make a ruby pre-processor that can rewrite elegantly the following:
 
@@ -114,7 +105,7 @@ h3. fix the jruby DB slowdowns sometimes seen.
 
 http://blog.pluron.com/2009/05/ruby-19-performance.html
 
-$75 rdp
+$100 rdp
 
 h3. create a ruby extension that wraps boost regexes
 
