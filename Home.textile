@@ -104,3 +104,21 @@ $500
 h3. fix some ruby2cext bugs
 
 $50 a piece. "1":http://github.com/rdp/ruby2cext/issues#issue/1 "2":http://github.com/rdp/ruby2cext/issues#issue/2
+
+h3. update the ruby core rdocs to use new rdoc syntax.
+
+It appears that the ruby core's rdocs work great with the rdoc from 2004, but not with the latest rdoc, bundled with trunk.  Update all the various files so that all their rdoc's *show up* now. "ref:"http://www.ruby-forum.com/topic/196970#new
+
+Bounty: $200
+
+h3. update gems to be ruby 1.9 friendly:
+
+ruby-serialport for windows win32console ruby-snarl
+
+$40 each
+
+h3. Core patches
+
+Come up with patches for a few ruby core items
+
+GC "getters+setters":http://redmine.ruby-lang.org/issues/show/1047 -- make a patch to be able to modify GC_MALLOC_LIMIT and whatever other constants are in gc.c that are useful.  Test the effects with ruby-benchmark-suite to make sure it doesn't actually slow things down.
