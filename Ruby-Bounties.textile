@@ -240,3 +240,9 @@ h3. __DIR__ for MRI
 Suggestions for this change have floated around on the core list.  This is a request for a patch to MRI trunk that enables __DIR__ as a precompiler directive (like __FILE__ is now).
 
 $50
+
+h3. make Gem.bin_path faster for windows
+
+Currently it is dreadfully slow.
+
+$100 rdp
