@@ -1,1 +1,21 @@
 Welcome to the ruby_bounties wiki!
+
+This is a list of projects that want to get done, but with a cash reward.  Place here any projects you wish to put a bounty on, in case someone out there would like to work on them but wouldn't be motivated enough without a little cash reward.  If there's one you're interested in that's already listed, feel free to list yourself as a contributor with an amount (like +$xx github_user_name).
+
+Note that users can also submit these ideas as Google Summer of Code projects, if they wish--these are open ideas, anyway.
+
+h3. MRI Half threaded GC
+
+Currently MRI's GC stops the interpreter dead in its tracks.  There is probably a way to run the "sweep phase in parallel":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/24229 with the rest of the interpreter.  Implement it, get it accepted into core, or at least make a reasonable attempt.  Or you could implement the "boehm gc":http://www.hpl.hp.com/personal/Hans_Boehm/gc with some difficulty--not actually sure if boehm would be faster than a home-brew equivalent or not.
+
+Sell off criteria:  should show faster ruby benchmark times if run on a dual-core machine, and implement the above.
+
+Amount: 
+$350 rogerdpack
+
+h3. implement 2K block size for the GC in the 1.8.x branch
+
+Currently the 1.9 branch uses a slightly more "RAM friendly" block size of 2K.  This project would backport that to the 1.8.x branch, and submit a patch to core.
+Difficulty: medium
+Amount:
+$100 rogerdpack
