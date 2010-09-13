@@ -240,3 +240,8 @@ h3. __DIR__ for MRI
 Suggestions for this change have floated around on the core list.  This is a request for a patch to MRI trunk that enables __DIR__ as a precompiler directive (like __FILE__ is now).
 
 $50
+
+h3. Replacement for irb
+
+A high quality replacement for irb so that you can step through *multi line* code blocks and not have it hurt you.
+So basically the same thing as currently, except that the up arrow reveals multi line code blocks, then allows you to edit one if you so desire (multi line).
