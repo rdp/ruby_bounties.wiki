@@ -47,7 +47,9 @@ $75 rdp
 h3. patch rubygems to hint on mispellation.
 
 If I type in gem install RubyLexer and it errs, could it not search for and give me a hint "rubylexer"?
-Amount: $50 rdp
+-Amount: $50 rdp-
+
+"completed":http://github.com/rdp/ruby_bounties/issues#issue/6 
 
 h3. Create a decompiler for YARV bytecode.
 
