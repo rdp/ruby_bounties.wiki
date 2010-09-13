@@ -259,3 +259,15 @@ h3(#libevent). A libevent wrapper
 requirement: be as fast as eventmachine.  That means that you'll probably need to do the socket opening and closing in C.  Only need TCP sockets.  Should be 1.9 compatible with rb_thread_blocking_region.
 
 $100 rdp
+
+h3. a super spedup version of rails
+
+Some super speed-up-ifier of rails is requested.
+
+Idea: using rails 3, create a way for you to convert the whole app to duby.  It might only have to run a subset of rails (i.e. you might have to re-write rails, so probably wouldn't want to write more than the absolute necessaries).  Regardless of how it is eventually implemented, It should provide a way for running rails production at lightning speeds.  It needn't necessarily satisfy active_supports "teardown, build up" stuff.  It should support active_record and normal views and controllers, et al.
+
+A few tips: possibly convert all symbols to strings, then you can use java strings for everything.  Possibly have a "build, examine" phase, where you use ruby to build the app and generate all methods, then inspect them and convert them all to duby.  
+
+Being able to run unit tests against the static stuff would also be necessary.
+
+$750 rdp
