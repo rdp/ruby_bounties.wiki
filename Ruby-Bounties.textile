@@ -143,15 +143,6 @@ better yet: at runtime notice hot spots, auto-convert them to duby/java
 
 $300 rdp
 
-h3. "endless" Ruby
-
-In a bit of python envy, some people wish that "end" and "}" (when not used) could be optional.
-Create a gem that allows ruby files formatted thus to work.
-Ideas: caleb's "endless":http://www.pubbs.net/200905/ruby/129030-ann-endless-ruby-002.html merged with polyglot.
-Maybe leverage 1.9's "-w" which tells you when it looks like one is missing?
-
-$50
-
 h3. ripper
 
 package "ripper" into a gem (currently it's 1.9 only)
