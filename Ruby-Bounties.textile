@@ -137,3 +137,28 @@ A ruby equivalent to "pyrex".
 Fully featured, of course :)
 
 $100 rdp
+
+h3. "insta duby" for jruby
+
+Provide ability to have code like
+
+<pre>
+def go a
+ if a == 300
+   return
+ else
+    go a + 1
+ end
+end
+go 1
+</pre>
+
+insta (static) convert it into duby (for def go(a: int)) or straight java--duby might be a convenient intermediate step)
+
+hint: use ruby2c, which does some analysis
+
+$200 rdp
+
+better yet: at runtime notice hot spots, auto-convert them to duby/java
+
+$300 rdp
