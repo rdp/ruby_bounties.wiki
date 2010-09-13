@@ -109,6 +109,8 @@ h3. Ruby analyzer
 
 A ruby "pre processor" which looks for unreachable statements, "et al":http://betterlogic.com/roger/?p=1809
 
+$100 rdp
+
 h3. Ruby pyrex
 
 A ruby equivalent to "pyrex".
