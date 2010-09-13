@@ -104,6 +104,12 @@ h3. mod_rails with jruby
 make it run with jruby (if it can run wsgi why not jruby?)
 $75 rdp
 
+h3. mod_rails with rubinius
+
+make passenger work with rubinius
+
+$50 rdp
+
 h3. mod_rails with php
 
 make it run with php on nginx (if it can run wsgi why not php--nginx needs a good php plugin?)
@@ -138,6 +144,8 @@ h3. Redcar debugger
 create an extension for the redcar editor that allows for step through ruby debugging (with local variables, stacktrace for current thread).
 
 $125 rdp
+
+
 
 h3. WebMe templates
 
