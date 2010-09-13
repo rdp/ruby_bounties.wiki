@@ -6,6 +6,8 @@ If you  want to work on one of these then please file an issue for it first, to 
 
 Note that users can also submit these ideas as Google Summer of Code projects, if they wish--these are open ideas, no copyright.
 
+Also note the existence of "this unrelated site":http://nextsprocket.com that has a more formal process, and a few other projects (and also takes a 3% cut of the profits, so take it as it comes).
+
 h3. Nokogiri pure-Java version for JRuby
 
 Sergio Arbeo spent last summer working on a pure Java version of Nokogiri. Nokogiri normally uses the C library libxml, either through a C extension on MRI or through FFI on JRuby. Unfortunately, many environments where JRuby runs do not allow native extensions like FFI. This means that, for example, you can't use Nokogiri for apps deployed to Google App Engine or Android devices.
