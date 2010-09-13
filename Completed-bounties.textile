@@ -1,3 +1,20 @@
+h3. Nokogiri pure-Java version for JRuby
+
+Sergio Arbeo spent last summer working on a pure Java version of Nokogiri. Nokogiri normally uses the C library libxml, either through a C extension on MRI or through FFI on JRuby. Unfortunately, many environments where JRuby runs do not allow native extensions like FFI. This means that, for example, you can't use Nokogiri for apps deployed to Google App Engine or Android devices.
+
+<a href="http://www.serabe.com/2009/12/31/helping-nokogiri-take-ii">Sergio needs help finishing Nokogiri-Java</a>. Many JRuby users would be very happy to see this happen.
+
+$50 headius
+-+$25 rdp-
+-+$100 dje-
+-+$200 tenderlove-
+-+$200 flavorjones-
+-+$50 tarcieri-
+-+$50 Serabe-
+
+some work has been "started":http://github.com/rdp/ruby_bounties/issues#issue/2
+looks like it has been "completed":http://groups.google.com/group/nokogiri-talk/browse_thread/thread/429cb1fa0b27579c
+
 
 h3. patch rubygems to hint on mispellation.
 
