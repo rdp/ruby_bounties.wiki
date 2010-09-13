@@ -6,36 +6,24 @@ If you  want to work on one of these then please file an issue for it first, to 
 
 Note that users can also submit these ideas as Google Summer of Code projects, if they wish--these are open ideas, no copyright.
 
-h3. MRI Half threaded GC
+h3. MRI Half threaded GC (or Boehm)
 
 Currently MRI's GC stops the interpreter dead in its tracks.  There is probably a way to run the "sweep phase in parallel":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/24229 with the rest of the interpreter.  Implement it, get it accepted into core, or at least make a reasonable attempt.  Or you could implement the "boehm gc":http://www.hpl.hp.com/personal/Hans_Boehm/gc with some difficulty--not actually sure if boehm would be faster than a home-brew attempt or not.
 
 Sell off criteria:  should show faster ruby benchmark times if run on a dual-core machine, implement the above, submit patch to core.
 
+Boehm might work.
+
 Amount: 
 $350 rdp
 
+
 h3. implement 2K block size for the GC in the 1.8.x branch
 
-Currently the 1.9 branch uses a slightly more "RAM friendly" heap block sizes of 2K.  This project would backport that to the 1.8.x branch, and submit a patch to core.
+Currently the 1.9 branch uses a slightly more "RAM friendly" heap block sizes of 2K.  This project would backport that to the 1.8.x branch with binary search is_pointer_to_heap, and submit a patch to core.
 Difficulty: medium
 Amount:
 $75 rdp
-
-h3. create a JIT interpreter for Ruby
-
-One that totally rocks, a la ludicrous (with full backtraces and everything).  Could be with jruby, Rubinius, whatever, as long as it runs at near native speed, and is rails compatible.
-
-Note: you can assume that at some point the users call a "concretize" method, and after that point they will no longer be defining methods which override previously defined methods of the same name.  That much you can assume.
-
-You can also have "lesser" backtraces, a la c-style backtraces or what not, if that's useful [it needs *something* to be able to backtrace it!]
-
-Needs to blow 1.9 out of the water speed wise and run rails much faster.
-
-Amount:
-$1400 rdp
-
-Hint: ruby2cext might be able to be retrofitted to fit (see comments at top of ) http://github.com/rdp/ruby2cext/blob/2f392292dc858aeaaffef4698561ea2e2e966c61/lib/ruby2cext/plugins/cache_call.rb
 
 h3. patch rubygems to hint on mispellation.
 
@@ -47,41 +35,13 @@ h3. Create a decompiler for YARV bytecode.
 Currently you can look at the "bytecode":http://wiki.github.com/rdp/ruby_tutorials_core/rubyvm for ruby methods, but not translate it back to Ruby code that generated (or that is equivalent to it).
 Amount: $100 rdp
 
-h3. Create a "source method parser" for 1.9
-
-Currently you can't get the original ruby source for a method in 1.9.  This project would parse ruby files and enumerate the methods and blocks found in that file, along with what line they started on.
-ex:
-file.rb:
-<pre><code>class A
- def go
-   32
-   33.times {}
- end
-</code></pre>
- becomes
-<pre><code>class A
- def go
-  return 32
- end
-method_line_ 1= "def go\n  32\n end" # some kind of comment here
-block_line_2 = "{}"
-</code></pre>
-
-thus allowing you to use this plus # source_location to easily retrieve method/proc sources.
-
 h3. Method inliner
 
-This one would basically be @klass.inline!@ which would redefine methods to suck in other existing methods of the class and place them inline.  It should work with return's, too, and speedup well.  Theroetically it is to be used before c_ifying, etc.
+This one would basically be @klass.inline!@ which would redefine methods within the class to suck in other existing methods of the class and place them inline.  It should work with return's, too, and speedup well.  Theroetically such a tool could be used to "inline methods" before c_ifying them, etc.
 
-Amount: $200 rdp
+Amount: $100 rdp
 
 hint: one possibility: change all local variable names to have a custom prefix, and put them in a block of some type.  An example might be: @terminator_1=true;while(terminator_1); terminator_1 = false; << old method>>; end@ and change return's to break's
-
-h3. Update YARD to have searchable method and class lists.
-
-Currently the hanna RDOC template allows you to search via method name, which is quite useful.  Implement this searchability into the YARD output template, also for classes.
-
-amount: $50
 
 h3. update hanna template to have searchable class names.
 
@@ -89,31 +49,27 @@ see "this ticket":http://github.com/mislav/hanna/issues/#issue/10
 
 amount: $35
 
-h3. bring ruby2cext up to 1.9 spec
+h3. fix some ruby2cext issues
 
-It needs some serious love.  Bring it up to 1.9 spec for normal code...including plugins.
+$40 "1":http://github.com/rdp/crystalizer/issues#issue/1 fix a yield error
 
-$450
+"$50":http://github.com/rdp/crystalizer/issues/#issue/23 rubinius compat
 
-h3. fix some ruby2cext bugs
+"$150":http://github.com/rdp/crystalizer/issues/#issue/23 1.9 compat
 
-$50 "1":http://github.com/rdp/crystalizer/issues#issue/1
+"$75":http://github.com/rdp/crystalizer/issues/issue/24 use right arity
 
-$50 "2":http://github.com/rdp/crystalizer/issues#issue/2
-
-$30 "3":http://github.com/rdp/crystalizer/issues#issue/5
+"$75":http://github.com/rdp/crystalizer/issues/issue/25 speed up cache_call
 
 h3. update the ruby core rdocs to use new rdoc syntax.
 
-It appears that the ruby core's rdocs work great with the rdoc from 2004, but not with the latest rdoc, bundled with trunk.  Update all the various files so that all their rdoc's *show up* now. "ref:"http://www.ruby-forum.com/topic/196970#new
+It appears that the ruby core's rdocs work great with the rdoc from 2004, but not with the latest rdoc, bundled with trunk.  Update all the various classes' rdocs so that all their rdoc's appear when run with the latest rdoc. "ref:"http://www.ruby-forum.com/topic/196970#new
 
-Bounty: $200
+Bounty: $100
 
 h3. update these gems to be ruby 1.9 friendly:
 
-ruby-serialport for windows win32console ruby-snarl
-
-$40 each
+ruby-serialport for windows $40
 
 h3. Core patches
 
@@ -123,15 +79,15 @@ GC "getters+setters":http://redmine.ruby-lang.org/issues/show/1047 -- make a pat
 
 GC: test if "this patch":http://redmine.ruby-lang.org/issues/show/641 makes the tests in ruby benchmark suite faster or slower.
 
-$20
+GC::Profiler "new method":http://redmine.ruby-lang.org/issues/show/2480
 
-h3. Patch to REE
+fix a mutex "bug":http://redmine.ruby-lang.org/issues/show/2394 ($40)
 
-Patch the latest REE (187) to include this GCD "patch":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/15114
+fix "gethostbyname":http://redmine.ruby-lang.org/issues/show/2319 in doze
 
-$20
+$25 each
 
-h3. Make a ruby pre-processor that can rewrite elegantly
+h3. Make a ruby pre-processor that can rewrite elegantly the following:
 
 @n.times { a = something}@
 
@@ -148,25 +104,20 @@ $75
 h3. fix the jruby DB slowdowns sometimes seen.
 
 http://blog.pluron.com/2009/05/ruby-19-performance.html
-$75
-
-h3. integrate boost hashes with ruby
-
-something along the lines of
-<pre><code>
-a = BHash.new(:int) # integer keys, rejects others, can do it with symbols, integers, floats, ruby strings
-</code></pre>
 
 $75
 
-h3. integrrate boost regex with ruby
+h3. create a ruby extension that wraps boost regexes
+
 something along the lines of
 <pre><code>
-a = BReg.new('abc(def)')
+a = Boost::Regex.new("abc")
+a = Boost::Regex.new("abc", Boost::Regex::INSENSITIVE)
+a = Boost::Regex.new(/abc/)
+a = Boost::Regex.new(/abc/i)
 >> 'abcdefghi' =~ a
 => 0
->> 'abcdefghi'.scan(a) do |setting, setting|; end
 >> 'abcdefghi'.scan(a).each do |setting|; end
 </code></pre>
 
-$75
+$95
