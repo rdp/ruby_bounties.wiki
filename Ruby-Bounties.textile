@@ -53,11 +53,11 @@ h3. Create a decompiler for YARV bytecode.
 Currently you can look at the "bytecode":http://wiki.github.com/rdp/ruby_tutorials_core/rubyvm for ruby methods, but not translate it back to Ruby code that generated (or that is equivalent to it).
 Amount: $100 rdp
 
-h3. Method inliner
+h3. -Method inliner-
 
 This one would basically be @klass.inline!@ which would redefine methods within the class to suck in other existing methods of the class and place them inline.  It should work with return's, too, and speedup well.  Theroetically such a tool could be used to "inline methods" before c_ifying them, etc.
 
-This is basically done (see coatl's stuff).
+completed by "rubymacros":http://github.com/coatl/rubymacros
 
 h3. update hanna template to have searchable class names.
 
