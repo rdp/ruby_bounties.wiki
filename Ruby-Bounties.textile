@@ -385,3 +385,9 @@ h3. ruby VLC bindings
 ffi ruby VLC bindings, like the python ones (auto-generatable)
 
 $100 rdp
+
+h3. a "ruby in the browser" like javascript
+
+hint: use javaFX and/or jruby.
+
+$300 rdp
