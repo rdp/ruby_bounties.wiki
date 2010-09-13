@@ -11,14 +11,14 @@ Currently MRI's GC stops the interpreter dead in its tracks.  There is probably 
 Sell off criteria:  should show faster ruby benchmark times if run on a dual-core machine, implement the above, submit patch to core.
 
 Amount: 
-$350 rogerdpack
+$350 rdp
 
 h3. implement 2K block size for the GC in the 1.8.x branch
 
 Currently the 1.9 branch uses a slightly more "RAM friendly" heap block sizes of 2K.  This project would backport that to the 1.8.x branch, and submit a patch to core.
 Difficulty: medium
 Amount:
-$100 rogerdpack
+$100 rdp
 
 h3. create a JIT interpreter for Ruby
 
@@ -31,17 +31,17 @@ You can also have "lesser" backtraces, a la c-style backtraces or what not, if t
 Needs to blow 1.9 out of the water speed wise and run rails much faster.
 
 Amount:
-$1500 rogerdpack
+$1500 rdp
 
 h3. patch rubygems to hint on mispellation.
 
 If I type in gem install RubyLexer and it errs, could it not search for and give me a hint "rubylexer"?
-Amount: $50
+Amount: $50 rdp
 
 h3. Create a decompiler for YARV bytecode.
 
 Currently you can look at the "bytecode":http://wiki.github.com/rogerdpack/ruby_code_tutorials/rubyvm for ruby methods, but not translate it back to Ruby code that generated (or that is equivalent to it).
-Amount: $100
+Amount: $100 rdp
 
 h3. Create a "method regurgitator" for 1.9
 
@@ -61,5 +61,12 @@ file.rb:
  end
 method_line_ 1= "def go\n  32\n end" # some kind of comment here
 block_line_2 = "{}"
+</code></pre>
 
-thus allowing you to use source_location to easily parse it.  Hint: 
+thus allowing you to use source_location to easily parse it.
+
+h3. Method inliner
+
+This one would basically be @klass.inline!@ which would redefine methods to suck in other existing methods of the class and place them inline.  It should work with return's, too, and speedup well.  Theroetically it is to be used before c_ifying, etc.
+
+Amount: $200 rdp
