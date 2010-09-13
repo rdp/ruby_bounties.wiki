@@ -271,3 +271,9 @@ A few tips: possibly convert all symbols to strings, then you can use java strin
 Being able to run unit tests against the static stuff would also be necessary.
 
 $750 rdp
+
+h3. A ruby wrapper to the libevent HTTP driver.
+
+libevent has its own (super fast) HTTP system.  This is for a Rack interface into that, whatever that might mean.  Extra credit if it can do both normal threaded ruby for output, as well as fibered stuff.
+
+$150 rdp
