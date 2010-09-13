@@ -79,7 +79,7 @@ h3. Core patches
 
 Come up with patches for a few ruby core items
 
-GC "getters+setters":http://redmine.ruby-lang.org/issues/show/1047 -- make a patch to be able to modify GC_MALLOC_LIMIT and whatever other constants are in gc.c that are useful.  Test the effects with ruby-benchmark-suite to make sure it doesn't actually slow things down.
+-GC "getters+setters":http://redmine.ruby-lang.org/issues/show/1047 : make a patch to be able to modify GC_MALLOC_LIMIT and whatever other constants are in gc.c that are useful.  Test the effects with ruby-benchmark-suite to make sure it doesn't actually slow things down.- (Patch submitted 03/05/2010 05:10 AM)
 
 $40 rdp
 
