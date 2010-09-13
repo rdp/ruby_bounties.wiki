@@ -123,6 +123,10 @@ Come up with patches for a few ruby core items
 
 GC "getters+setters":http://redmine.ruby-lang.org/issues/show/1047 -- make a patch to be able to modify GC_MALLOC_LIMIT and whatever other constants are in gc.c that are useful.  Test the effects with ruby-benchmark-suite to make sure it doesn't actually slow things down.
 
+GC: test if "this patch":http://redmine.ruby-lang.org/issues/show/641 makes the tests in ruby benchmark suite faster or slower.
+
+$20
+
 h3. Patch to REE
 
 Patch the latest REE (187) to include this GCD "patch":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/15114
