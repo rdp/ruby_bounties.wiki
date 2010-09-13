@@ -273,3 +273,38 @@ import('lib/some_class' :SomeClass)
 Something like that.
 
 $150 rdp
+
+h3. http/https downloader
+
+A gem to allow a web based user to upload files to the hosting server such that they may be accessed by users in a designated IP address range. This will allow users to bypass attachment restrictions on inbound emails.
+
+      - the page should allow the user to specify a list of files if need be.
+            - The user should be able to specify multiple files from the same source directory simultaneously (from within the browse dialogue).
+            - the user should be able to change the upload order such that high priority files are uploaded first.
+
+      - Each uploaded file should be stored in a directory on the server which has a name that is derived from it's MD5 hash. This will prevent good uploads getting clobbered and stop failed uploads from attempting a retry because of no-clobber.
+
+      - The user should have the option to throttle the uploads.
+
+      - email the intended recipient of the uploaded file(s) with download URL(s) and an optional UTF8 message. Multiple email addresses per file should be permitted.
+
+      - if multiple files are being uploaded, the user should be able to specify different recipients for each file. Recipient email addresses should auto populate down the remainder of the list.
+
+      - a different download link is provided to the up-loader, but the link is only usable from the IP address that uploaded the file
+
+      - automatic retry of uploads
+
+And has administrative options including:
+
+      - global throttling (with schedule)
+
+      - only accepting target email addresses from specified email domains.
+
+      - captcha check.
+
+      - automatically removes files after a specified period of no access.
+
+      - retain files for longer if they have never been accessed.
+            - remind intended recipients periodically if the file has not been accessed at least once.
+
+Price negotiable, intended for GPL release.
