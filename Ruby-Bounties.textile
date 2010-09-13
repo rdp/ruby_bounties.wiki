@@ -99,13 +99,13 @@ $40
 h3. mod_rails with jruby
 
 make it run with jruby (if it can run wsgi why not jruby?)
-$75
+$75 (who? please add your github ID)
 
 h3. fix the jruby DB slowdowns sometimes seen.
 
 http://blog.pluron.com/2009/05/ruby-19-performance.html
 
-$75
+$75 (who? please add your github ID)
 
 h3. create a ruby extension that wraps boost regexes
 
