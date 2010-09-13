@@ -177,3 +177,31 @@ h3. ripper
 package "ripper" into a gem
 
 $50 rdp
+
+h3. Python's multi-process for ruby
+
+Implement a POSIX compatible gem that allows for the standard threading API's to be used multi process.
+ex something like:
+
+<pre>
+require 'multi_process_override_normal_threading' # you can assume this will be called 'early' in the program, before any threads or mutexes or condition variables are created.
+</pre>
+
+It should have working mutexes and condition variables, and sharable (cross process) native, hard coded length arrays, like arrays of integers, strings, floats.
+ex something like:
+
+<pre>
+a = SharedArray.new(:int, 5000) # after this point, any process will 'share' that array
+a[33] = 55555
+</pre>
+
+You don't have to allow for arrays of strings, but some way to transfer marshallled data using native memory, like perhaps:
+
+<pre>
+a = SharedString.new(10000) # size 10000
+a.set(Marshal.dump [1,2,3])
+</pre>
+
+Suggestion: package the apache APR.  Also don't have to worry about windows here (windows can just use normal threads).
+
+$200 rdp
