@@ -141,3 +141,13 @@ h3. Make a ruby pre-processor that can rewrite easily, a la
 
 can be rewritten to @a = 0; while(a < 1000); a_internal = something; ; end@ (that's faster)
 But it needs to be able to handle arbitrary expressions.
+
+h3. mod_rails with jruby
+
+make it run with jruby (if it can run wsgi why not jruby?)
+$75
+
+h3. fix the jruby DB slowdowns sometimes seen.
+
+http://blog.pluron.com/2009/05/ruby-19-performance.html
+$75
