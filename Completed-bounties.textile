@@ -69,3 +69,12 @@ a = Boost::Regex.new(/abc/i)
 -$95 rdp-
 
 "completed by Michael Edgar":http://github.com/michaeledgar/ruby-boost-regex
+
+
+h3. windows native installer
+
+Something that can package up a ruby installation and make it fit for windows consumption.  Like a setup.exe file or what not, one click installer.
+
+hints: the InnoSetup of rubyInstaller, or the ruby-ified setup of "http://www.osk.3web.ne.jp/~nyasu/vruby/vrproject-e.html":visualuruby
+
+appears that there are indeed "options":http://wiki.github.com/rdp/ruby_tutorials_core/ruby-talk-faq#ruby_to_exe
