@@ -1,0 +1,54 @@
+
+h3. patch rubygems to hint on mispellation.
+
+If I type in gem install RubyLexer and it errs, could it not search for and give me a hint "rubylexer"?
+-Amount: $50 rdp-
+
+"completed":http://github.com/rdp/ruby_bounties/issues#issue/6 
+
+
+h3. Method inliner
+
+This one would basically be @klass.inline!@ which would redefine methods within the class to suck in other existing methods of the class and place them inline.  It should work with return's, too, and speedup well.  Theroetically such a tool could be used to "inline methods" before c_ifying them, etc.
+
+completed by "rubymacros":http://github.com/coatl/rubymacros
+
+h3. Core patch
+
+
+
+Come up with patches for a few ruby core items
+
+-GC "getters+setters":http://redmine.ruby-lang.org/issues/show/1047 : make a patch to be able to modify GC_MALLOC_LIMIT and whatever other constants are in gc.c that are useful.  Test the effects with ruby-benchmark-suite to make sure it doesn't actually slow things down.- (Patch submitted 03/05/2010 05:10 AM)
+
+$40 rdp
+
+
+h3. -Make a ruby pre-processor that can rewrite elegantly the following:-
+
+@n.times { a = something}@
+
+can be rewritten to @a = 0; while(a < 1000); a_internal = something; ; end@ (that's faster)
+But it needs to be able to handle arbitrary expressions/regex, etc.
+
+-$40 (rdp)-
+
+completed by "rubymacros":http://github.com/coatl/rubymacros
+
+
+h3. -create a ruby extension that wraps boost regexes-
+
+something along the lines of
+<pre><code>
+a = Boost::Regex.new("abc")
+a = Boost::Regex.new("abc", Boost::Regex::INSENSITIVE)
+a = Boost::Regex.new(/abc/)
+a = Boost::Regex.new(/abc/i)
+>> 'abcdefghi' =~ a
+=> 0
+>> 'abcdefghi'.scan(a).each do |setting|; end
+</code></pre>
+
+-$95 rdp-
+
+"completed by Michael Edgar":http://github.com/michaeledgar/ruby-boost-regex
