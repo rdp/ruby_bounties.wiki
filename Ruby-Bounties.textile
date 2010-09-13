@@ -126,3 +126,7 @@ h3. java inline for MRI
 see "here":http://www.ruby-forum.com/topic/202313#new
 
 $45 rdp
+
+h3. Ruby analyzer
+
+A ruby "pre processor" which looks for unreachable statements, "et al":http://betterlogic.com/roger/?p=1809
