@@ -85,4 +85,10 @@ see "this ticket":http://github.com/mislav/hanna/issues/#issue/10
 
 amount: $35
 
-h3.
+h3. fix some bugs in rdoc
+
+"bug 1":http://rubyforge.org/tracker/index.php?func=detail&aid=27162&group_id=627&atid=2472 
+amount: $20
+
+"bug 2":http://rubyforge.org/tracker/index.php?func=detail&aid=26269&group_id=627&atid=2472
+amount: $20
