@@ -375,3 +375,7 @@ h3. django for ruby
 as described  (full...)
 
 $500 rdp
+
+h3. a ruby "win32 forms tester" 
+
+Using enumerate windows, et al, write something that's as easy to use as watir but just allows for testing on generic windows forms.  "http://stackoverflow.com/questions/3344352/find-specific-button-with-rubys-win32api/3392363#3392363":http://stackoverflow.com/questions/3344352/find-specific-button-with-rubys-win32api/3392363#3392363
