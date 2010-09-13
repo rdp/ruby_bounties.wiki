@@ -47,7 +47,7 @@ h3. update hanna template to have searchable class names.
 
 see "this ticket":http://github.com/mislav/hanna/issues/#issue/10
 
-amount: $35
+amount: $35 rdp
 
 h3. fix some ruby2cext issues
 
@@ -61,15 +61,17 @@ $40 "1":http://github.com/rdp/crystalizer/issues#issue/1 fix a yield error
 
 "$75":http://github.com/rdp/crystalizer/issues/issue/25 speed up cache_call
 
+(all rdp)
+
 h3. update the ruby core rdocs to use new rdoc syntax.
 
 It appears that the ruby core's rdocs work great with the rdoc from 2004, but not with the latest rdoc, bundled with trunk.  Update all the various classes' rdocs so that all their rdoc's appear when run with the latest rdoc. "ref:"http://www.ruby-forum.com/topic/196970#new
 
-Bounty: $100
+Bounty: $100 rdp
 
 h3. update these gems to be ruby 1.9 friendly:
 
-ruby-serialport for windows $40
+ruby-serialport for windows $40 rdp
 
 h3. Core patches
 
@@ -85,7 +87,7 @@ fix a mutex "bug":http://redmine.ruby-lang.org/issues/show/2394 ($40)
 
 fix "gethostbyname":http://redmine.ruby-lang.org/issues/show/2319 in doze
 
-$25 each
+$25 each (rdp)
 
 h3. Make a ruby pre-processor that can rewrite elegantly the following:
 
@@ -94,18 +96,24 @@ h3. Make a ruby pre-processor that can rewrite elegantly the following:
 can be rewritten to @a = 0; while(a < 1000); a_internal = something; ; end@ (that's faster)
 But it needs to be able to handle arbitrary expressions/regex, etc.
 
-$40
+$40 (rdp)
 
 h3. mod_rails with jruby
 
 make it run with jruby (if it can run wsgi why not jruby?)
-$75 (who? please add your github ID)
+$75 rdp
+
+h3. mod_rails with php
+
+make it run with php on nginx (if it can run wsgi why not php--nginx needs a good php plugin?)
+$75 rdp
+
 
 h3. fix the jruby DB slowdowns sometimes seen.
 
 http://blog.pluron.com/2009/05/ruby-19-performance.html
 
-$75 (who? please add your github ID)
+$75 rdp
 
 h3. create a ruby extension that wraps boost regexes
 
@@ -120,13 +128,13 @@ a = Boost::Regex.new(/abc/i)
 >> 'abcdefghi'.scan(a).each do |setting|; end
 </code></pre>
 
-$95
+$95 rdp
 
 h3. Redcar debugger
 
 create an extension for the redcar editor that allows for step through ruby debugging (with local variables, stacktrace for current thread).
 
-$125
+$125 rdp
 
 h3. WebMe templates
 
@@ -140,6 +148,7 @@ h3. JRuby C Extension Support
 There is a very early project at <a href="http://github.com/wmeissner/jruby-cext">http://github.com/wmeissner/jruby-cext</a> to produce a C extension API for JRuby. Although JRuby has access to Java libraries and supports FFI, at times you simply just need a nice C API to hook into. This project needs help from C hackers interested in getting the "safe" parts of the Ruby C API functioning on JRuby. The JRuby core team will provide support and guidance.
 
 $50 headius
++$25 rdp
 
 h3. Nokogiri pure-Java version for JRuby
 
@@ -148,3 +157,4 @@ Sergio Arbeo spent last summer working on a pure Java version of Nokogiri. Nokog
 <a href="http://www.serabe.com/2009/12/31/helping-nokogiri-take-ii">Sergio needs help finishing Nokogiri-Java</a>. Many JRuby users would be very happy to see this happen.
 
 $50 headius
++$25 rdp
