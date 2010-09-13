@@ -70,3 +70,15 @@ h3. Method inliner
 This one would basically be @klass.inline!@ which would redefine methods to suck in other existing methods of the class and place them inline.  It should work with return's, too, and speedup well.  Theroetically it is to be used before c_ifying, etc.
 
 Amount: $200 rdp
+
+h3. Update YARD to have searchable method and class lists.
+
+Currently the hanna RDOC template allows you to search via method name, which is quite useful.  Implement this searchability into the YARD output template, also for classes.
+
+amount: $100
+
+h3. update hanna to have searchable class names.
+
+see "this ticket":http://github.com/mislav/hanna/issues/#issue/10
+
+amount: $35
