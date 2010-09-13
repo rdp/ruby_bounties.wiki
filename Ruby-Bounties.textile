@@ -118,7 +118,7 @@ Fully featured, of course :)
 
 $100 rdp
 
-h3. "insta duby" for jruby (or "insta ruby -> java")
+h3. "insta duby/miray" for jruby (or "insta ruby -> java")
 
 Provide ability to have code like
 
@@ -133,15 +133,15 @@ end
 go 1
 </pre>
 
-insta (static) convert it into duby (for def go(a: int)) or straight java--duby might be a convenient intermediate step)
+insta (static) convert it into duby/mirah (for def go(a: int)) or straight java-- mirah might be a convenient intermediate step)
 
-hint: use ruby2c, which does some analysis
+hint: use ruby2c, which does some analysis?
 
 $200 rdp
 
-better yet: at runtime notice hot spots, auto-convert them to duby/java
+better yet: at runtime notice hot spots, auto-convert them to duby/java and compile them.  Or provide for a "hot spot analysis" pass, then convert.
 
-$300 rdp
+$400 rdp
 
 h3. ripper
 
@@ -177,13 +177,15 @@ Suggestion: package the apache APR which does things like this (or boost, I supp
 
 $200 rdp
 
-h3. ffi win32console
+h3. auto-magic ffi'er
+
+Your quest: something that will "port" ruby C extensions into ffi.
+ex: given win32console, it can grab it, re-write it to be "ffi inliner":http://github.com/remogatto/ffi-inliner
+ compatible, and compile it. Oh boy!
 
 Your quest: port "win32console":http://github.com/luislavena/win32console to jruby (et al) by making it ffi compatible.
 
-possible solution: "ffi inliner":http://github.com/remogatto/ffi-inliner
-
-$75 rdp
+$175 rdp
 
 h3. inlineable method parameters
 
@@ -224,14 +226,6 @@ So basically the same thing as currently, except that the up arrow reveals multi
 
 $100 rdp
 
-h3. ffi sqlite3 driver
-
-As stated (ffi), good enough to work with rails, compatible with recent versions of sqlite3.
-
-$100 rdp
-
-Some work has been "http://github.com/qoobaa/sqlite3/network":started previous to me even putting this up
-
 h3(#libevent). A libevent wrapper
 
 requirement: be as fast as eventmachine.  That means that you'll probably need to do the socket opening and closing in C.  Only need TCP sockets.  Should be 1.9 compatible with rb_thread_blocking_region.
@@ -250,7 +244,7 @@ Being able to run unit tests against the static stuff would also be necessary.
 
 $750 rdp
 
-h3. A ruby wrapper to the libevent HTTP driver.
+h3. A ruby wrapper to the libevent HTTP server.
 
 libevent has its own (super fast) HTTP system.  This is for a Rack interface into that, whatever that might mean.  Extra credit if it can do both normal threaded ruby for output, as well as fibered stuff.
 
@@ -388,6 +382,10 @@ $100 rdp
 
 h3. a "ruby in the browser" like javascript
 
-hint: use javaFX and/or jruby.
+hint: use javaFX and/or jruby.  No Silverlight :)
+
+$300 rdp
+
+h3. some type of JavaFX + mirah merger
 
 $300 rdp
