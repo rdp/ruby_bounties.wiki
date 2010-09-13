@@ -25,3 +25,8 @@ h3. create a JIT interpreter for Ruby
 One that totally rocks, a la ludicrous.
 Amount:
 $1000 rogerdpack
+
+h3. patch rubygems to hint on mispellation.
+
+If I type in gem install RubyLexer and it errs, could it not search for and give me a hint "rubylexer"?
+Amount: $50
