@@ -132,3 +132,7 @@ h3. Patch to REE
 Patch the latest REE (187) to include this GCD "patch":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/15114
 
 $20
+
+h3. Make the equivalent of the multi processing module for Python, for Ruby.
+
+$150 linux compat. only :) full API :)
