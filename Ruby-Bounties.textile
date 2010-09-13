@@ -118,7 +118,7 @@ Fully featured, of course :)
 
 $100 rdp
 
-h3. "insta duby/miray" for jruby (or "insta ruby -> java")
+h3. "insta duby/mirah" for jruby (or "insta ruby -> java")
 
 Provide ability to have code like
 
@@ -135,13 +135,31 @@ go 1
 
 insta (static) convert it into duby/mirah (for def go(a: int)) or straight java-- mirah might be a convenient intermediate step)
 
-hint: use ruby2c, which does some analysis?
+Hint: use ruby2c, which does some analysis? or perhaps use the unit tests to determine typing information.
 
 $200 rdp
 
 better yet: at runtime notice hot spots, auto-convert them to duby/java and compile them.  Or provide for a "hot spot analysis" pass, then convert.
 
-$400 rdp
+I guess this is just with ints/strings et al (basic shared types)
+
+$300 rdp
+
+h3. create a working Mirah std lib
+
+Add ability to do 
+
+<pre>
+a = 'abc'
+a.strip!
+b = [1,2,3]
+b.map{|d| d * 2}.sort.map!{|b| b*2}
+File.read('abc').lines.each{|l| p l}
+</pre>
+
+and it works (ruby-ish arrays, strings, blocks, regexes, File I/O).
+
+$500 rdp
 
 h3. ripper
 
@@ -338,7 +356,7 @@ $200 rdp
 
 h3. shooes in jruby
 
-Shooes is kind of dead...so let's write something with similar functionality/code layout but that's more maintainable, like using swing or swt.
+Shooes is kind of buggy...so let's write something with similar functionality/code layout but that's more maintainable, like using swing or swt.
 
 $300 rdp
 
@@ -348,7 +366,7 @@ $300 rdp
 
 h3. InnoSetup replacement written in Ruby
 
-should allow for installation, registry et al
+should allow for installation, registry associations/uninstall et al, but with descriptors in ruby.
 
 $300 rdp
 
@@ -360,7 +378,7 @@ $100 rdp
 
 h3. django for mirah
 
-as described :))
+as described :)
 
 $500 rdp
 
@@ -370,13 +388,13 @@ as described  (full...)
 
 $500 rdp
 
-h3. a ruby "win32 forms tester" 
+h3. a ruby "win32 testing helper" 
 
 Using enumerate windows, et al, write something that's as easy to use as watir but just allows for testing on generic windows forms.  "http://stackoverflow.com/questions/3344352/find-specific-button-with-rubys-win32api/3392363#3392363":http://stackoverflow.com/questions/3344352/find-specific-button-with-rubys-win32api/3392363#3392363
 
 h3. ruby VLC bindings
 
-ffi ruby VLC bindings, like the python ones (auto-generatable)
+ffi ruby VLC bindings, like the python ones (auto-generatable/ed ffi)
 
 $100 rdp
 
