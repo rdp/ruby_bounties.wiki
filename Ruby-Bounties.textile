@@ -134,3 +134,17 @@ Ten bucks for any kick-ass templates for <a href="http://proutils.github.com/web
 See <a href="http://wiki.github.com/proutils/webme/bounties">WebMe's Bounties Page</a> for more information.
 
 $10
+
+h3. JRuby C Extension Support
+
+There is a very early project at <a href="http://github.com/wmeissner/jruby-cext">http://github.com/wmeissner/jruby-cext</a> to produce a C extension API for JRuby. Although JRuby has access to Java libraries and supports FFI, at times you simply just need a nice C API to hook into. This project needs help from C hackers interested in getting the "safe" parts of the Ruby C API functioning on JRuby. The JRuby core team will provide support and guidance.
+
+$50 headius
+
+h3. Nokogiri pure-Java version for JRuby
+
+Sergio Arbeo spent last summer working on a pure Java version of Nokogiri. Nokogiri normally uses the C library libxml, either through a C extension on MRI or through FFI on JRuby. Unfortunately, many environments where JRuby runs do not allow native extensions like FFI. This means that, for example, you can't use Nokogiri for apps deployed to Google App Engine or Android devices.
+
+<a href="http://www.serabe.com/2009/12/31/helping-nokogiri-take-ii">Sergio needs help finishing Nokogiri-Java</a>. Many JRuby users would be very happy to see this happen.
+
+$50 headius
