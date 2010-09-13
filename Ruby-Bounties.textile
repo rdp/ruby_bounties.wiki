@@ -338,3 +338,15 @@ h3. Speed up rails startup
 currently with rails on windows, mingw 1.9, even with the faster_require gem rails is slow to load.  Fix.
 
 $100 rdp
+
+h3. AutoHotKey ruby bindings
+
+Currently AutoHotKey is stuck with their own rather limited scripting language.  But they have many useful functions within them, so it would be convenient to have Ruby bindings, like
+
+<pre>
+bind 'Win+Up' do
+ send 'Volume_Up' # sends the Volume_Up button
+end
+</pre>
+
+$300 rdp
