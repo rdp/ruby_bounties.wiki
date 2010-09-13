@@ -407,3 +407,20 @@ $300 rdp
 h3. some type of JavaFX + mirah merger
 
 $300 rdp
+
+h3. some "ruby shell" replacement
+
+Rush looks cool, but I'm looking for something that's as easy as
+
+<pre>
+>> ls
+...
+>> ls | grep a
+...
+>> !for line in `ls | grep a` do puts line; end
+...
+</pre>
+
+with working history
+
+$400 rdp
