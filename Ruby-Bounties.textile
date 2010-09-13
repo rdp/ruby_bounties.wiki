@@ -44,25 +44,12 @@ Difficulty: medium
 Amount:
 $75 rdp
 
-h3. patch rubygems to hint on mispellation.
-
-If I type in gem install RubyLexer and it errs, could it not search for and give me a hint "rubylexer"?
--Amount: $50 rdp-
-
-"completed":http://github.com/rdp/ruby_bounties/issues#issue/6 
-
 h3. Create a decompiler for YARV bytecode.
 
 Currently you can look at the "bytecode":http://wiki.github.com/rdp/ruby_tutorials_core/rubyvm for ruby methods, but not translate it back to Ruby code that generated (or that is equivalent to it).
 Amount: $100 rdp
 
 some work has been "started":http://github.com/rdp/ruby_bounties/issues/#issue/4
-
-h3. Method inliner
-
-This one would basically be @klass.inline!@ which would redefine methods within the class to suck in other existing methods of the class and place them inline.  It should work with return's, too, and speedup well.  Theroetically such a tool could be used to "inline methods" before c_ifying them, etc.
-
-completed by "rubymacros":http://github.com/coatl/rubymacros
 
 h3. update hanna template to have searchable class names.
 
@@ -76,30 +63,17 @@ It appears that the ruby core's rdocs work great with the rdoc from 2004, but no
 
 Bounty: $100 rdp
 
-h3. Core patches
-
-Come up with patches for a few ruby core items
-
--GC "getters+setters":http://redmine.ruby-lang.org/issues/show/1047 : make a patch to be able to modify GC_MALLOC_LIMIT and whatever other constants are in gc.c that are useful.  Test the effects with ruby-benchmark-suite to make sure it doesn't actually slow things down.- (Patch submitted 03/05/2010 05:10 AM)
-
-$40 rdp
+h3. Core patch
 
 GC: test if "this patch":http://redmine.ruby-lang.org/issues/show/641 makes the tests in ruby benchmark suite faster or slower.
 
 $25 rdp
 
-truly fix "ascii slowdown":http://redmine.ruby-lang.org/issues/show/1332 in doze $100 rdp
+h3. Core patch
 
-h3. -Make a ruby pre-processor that can rewrite elegantly the following:-
+truly fix "ascii slowdown":http://redmine.ruby-lang.org/issues/show/1332 in doze 
 
-@n.times { a = something}@
-
-can be rewritten to @a = 0; while(a < 1000); a_internal = something; ; end@ (that's faster)
-But it needs to be able to handle arbitrary expressions/regex, etc.
-
--$40 (rdp)-
-
-completed by "rubymacros":http://github.com/coatl/rubymacros
+$100 rdp
 
 h3. mod_rails with jruby
 
@@ -117,29 +91,11 @@ h3. mod_rails with php
 make it run with php on nginx (if it can run wsgi why not php--nginx needs a good php plugin?)
 $75 rdp
 
-
 h3(#jruby_slowdown). fix the jruby DB slowdowns sometimes seen.
 
 http://blog.pluron.com/2009/05/ruby-19-performance.html
 
 $100 rdp
-
-h3. -create a ruby extension that wraps boost regexes-
-
-something along the lines of
-<pre><code>
-a = Boost::Regex.new("abc")
-a = Boost::Regex.new("abc", Boost::Regex::INSENSITIVE)
-a = Boost::Regex.new(/abc/)
-a = Boost::Regex.new(/abc/i)
->> 'abcdefghi' =~ a
-=> 0
->> 'abcdefghi'.scan(a).each do |setting|; end
-</code></pre>
-
--$95 rdp-
-
-"completed by Michael Edgar":http://github.com/michaeledgar/ruby-boost-regex
 
 h3. Redcar debugger
 
@@ -161,7 +117,7 @@ h3. JRuby C Extension Support
 There is a very early project at <a href="http://github.com/wmeissner/jruby-cext">http://github.com/wmeissner/jruby-cext</a> to produce a C extension API for JRuby. Although JRuby has access to Java libraries and supports FFI, at times you simply just need a nice C API to hook into. This project needs help from C hackers interested in getting the "safe" parts of the Ruby C API functioning on JRuby. The JRuby core team will provide support and guidance.
 
 $50 headius
-+$25 rdp
+$25 rdp
 
 h3. java inline for MRI
 
