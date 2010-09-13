@@ -35,6 +35,8 @@ Needs to blow 1.9 out of the water speed wise and run rails much faster.
 Amount:
 $1500 rdp
 
+Hint: ruby2cext might be able to be retrofitted to fit (see comments at top of ) http://github.com/rdp/ruby2cext/blob/2f392292dc858aeaaffef4698561ea2e2e966c61/lib/ruby2cext/plugins/cache_call.rb
+
 h3. patch rubygems to hint on mispellation.
 
 If I type in gem install RubyLexer and it errs, could it not search for and give me a hint "rubylexer"?
@@ -92,3 +94,9 @@ amount: $20
 
 "bug 2":http://rubyforge.org/tracker/index.php?func=detail&aid=26269&group_id=627&atid=2472
 amount: $20
+
+h3. bring ruby2cext up to 1.9 spec
+
+It needs some serious love.  Bring it up to 1.9 spec for normal code...including plugins.
+
+$500
