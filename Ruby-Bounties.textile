@@ -213,3 +213,29 @@ Your quest: port "win32console":http://github.com/luislavena/win32console to jru
 possible solution: "ffi inliner":http://github.com/remogatto/ffi-inliner
 
 $75 rdp
+
+h3. inlineable method parameters
+
+Your goal: be able to do the following:
+
+<pre>
+class A
+ def move(from_x, to_y)
+ end
+end
+A.new.move(3,4)
+A.new.move_from_x(3).to_y(4)
+</pre>
+
+and possibly other incantations, like
+
+<pre>
+class A
+ def move_from_x_to_y(x, y)
+ end
+end
+A.new.move_from(3).to(4)
+A.new.move_from_x(3).to_y(4)
+</pre>
+
+$100 rdp
