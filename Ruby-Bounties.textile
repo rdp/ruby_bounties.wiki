@@ -260,7 +260,7 @@ requirement: be as fast as eventmachine.  That means that you'll probably need t
 
 $100 rdp
 
-h3. a super spedup version of rails
+h3(#speed_up_rails). a super spedup version of rails
 
 Some super speed-up-ifier of rails is requested.
 
