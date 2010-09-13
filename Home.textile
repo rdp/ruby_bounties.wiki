@@ -97,7 +97,7 @@ $450
 
 h3. fix some ruby2cext bugs
 
-$50 a piece. "1":http://github.com/rdp/crystalizer/issues#issue/1
+$50 "1":http://github.com/rdp/crystalizer/issues#issue/1
 
 $50 "2":http://github.com/rdp/crystalizer/issues#issue/2
 
