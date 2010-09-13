@@ -86,11 +86,6 @@ make passenger work with rubinius
 
 $50 rdp
 
-h3. mod_rails with php
-
-make it run with php "on nginx":http://groups.google.com/group/phusion-passenger/browse_thread/thread/8ba070df9399ca22/e4ed7104ace30f63?lnk=gst&q=php#e4ed7104ace30f63 (if it can run wsgi why not php--nginx needs a good php plugin?)
-$100 rdp
-
 h3(#jruby_slowdown). fix the jruby DB slowdowns sometimes seen.
 
 http://blog.pluron.com/2009/05/ruby-19-performance.html
