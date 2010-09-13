@@ -349,4 +349,4 @@ bind 'Win+Up' do
 end
 </pre>
 
-$300 rdp
+$200 rdp
