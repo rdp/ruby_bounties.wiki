@@ -111,7 +111,7 @@ http://blog.pluron.com/2009/05/ruby-19-performance.html
 
 $100 rdp
 
-h3. create a ruby extension that wraps boost regexes
+h3. -create a ruby extension that wraps boost regexes-
 
 something along the lines of
 <pre><code>
@@ -124,9 +124,9 @@ a = Boost::Regex.new(/abc/i)
 >> 'abcdefghi'.scan(a).each do |setting|; end
 </code></pre>
 
-$95 rdp
+-$95 rdp-
 
-Michael has "started":http://github.com/michaeledgar/ruby-boost-regex
+"completed by Michael Edgar":http://github.com/michaeledgar/ruby-boost-regex
 
 h3. Redcar debugger
 
