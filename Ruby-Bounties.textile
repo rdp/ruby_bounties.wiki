@@ -1,10 +1,10 @@
 Welcome to a list of open source bounties for ruby development!
 
-This is a list of projects that want to get done, but with a cash reward.  Place here any projects you wish to put a bounty on or look for one to work on.  If there's one you're interested in seeing completed that's already listed that you'd like to help, feel free to list yourself as an additional contributor with an amount (like +$amount github_user_name).
+This is a list of projects that want to get done, but with a cash reward.  Place here any projects you wish to put a bounty on or look for one to work on (remember to advertise them as well on mailing lists et al).  If there's one you're interested in seeing completed that's already listed that you'd like to help, feel free to list yourself as an additional contributor with an amount (like +$amount github_user_name).
 
 If you  want to work on one of these then please file an issue for it first, to start a discussion and collaborate with others if any exist.
 
-Note that users can also submit these ideas as Google Summer of Code projects, if they wish--these are open ideas, no copyright.
+Note that users can also submit these ideas as Google Summer of Code projects, if they wish--the ideas are open (though I suppose the code to complete them could be placed under copyright if desired by the paying party).
 
 Also note the existence of "this unrelated site":http://nextsprocket.com that has a more formal process, and a few other projects (and also takes a 3% cut of the profits, so take it as it comes).
 
