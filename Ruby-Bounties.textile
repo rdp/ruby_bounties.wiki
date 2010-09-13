@@ -171,3 +171,9 @@ Ideas: caleb's "endless":http://www.pubbs.net/200905/ruby/129030-ann-endless-rub
 Maybe leverage 1.9's "-w" which tells you when it looks like one is missing?
 
 $50
+
+h3. ripper
+
+package "ripper" into a gem
+
+$50 rdp
