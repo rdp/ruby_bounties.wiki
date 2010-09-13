@@ -332,3 +332,9 @@ h3. Github wiki
 Create some way to have a git-ified wiki that can be forked, etc.  Integration with github "somehow" might be nice.
 
 $100 rdp
+
+h3. optimize rails (pure ruby)
+
+Rails and ActiveRecord are known to be pretty costly.  Optimize them to the hilt.
+
+(money based on improvement and effort it required, but will be negotiable.)
