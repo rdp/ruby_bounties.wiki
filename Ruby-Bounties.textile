@@ -158,3 +158,9 @@ Sergio Arbeo spent last summer working on a pure Java version of Nokogiri. Nokog
 
 $50 headius
 +$25 rdp
+
+h3. java inline for MRI
+
+see "here":http://www.ruby-forum.com/topic/202313#new
+
+$45 rdp
