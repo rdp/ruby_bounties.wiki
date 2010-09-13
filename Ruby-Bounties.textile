@@ -318,3 +318,9 @@ See "here":http://www.igvita.com/2010/06/07/rails-performance-needs-an-overhaul/
 I would implement it like an interceptor of queries, using some queueing system (either thread or fibered).  Probably threaded.
 
 $150 rdp
+
+h3. windows native installer
+
+Something that can package up a ruby installation and make it fit for windows consumption.  Like a setup.exe file or what not, one click installer.
+
+$100 rdp
