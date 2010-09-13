@@ -356,3 +356,13 @@ h3. shooes in jruby
 Shooes is kind of dead...so let's write something with similar functionality/code layout but that's more maintainable, like using swing or swt.
 
 $300 rdp
+
+h3. insta ruby -> scala converter
+
+$300 rdp
+
+h3. InnoSetup replacement written in Ruby
+
+should allow for installation, registry et al
+
+$300 rdp
