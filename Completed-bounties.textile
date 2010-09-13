@@ -88,3 +88,11 @@ Ideas: caleb's "endless":http://www.pubbs.net/200905/ruby/129030-ann-endless-rub
 Maybe leverage 1.9's "-w" which tells you when it looks like one is missing?
 
 completed by http://github.com/michaeledgar/seamless ($50)
+
+h3. ffi sqlite3 driver
+
+As stated (ffi), good enough to work with rails, compatible with recent versions of sqlite3.
+
+$100 rdp
+
+This was "http://github.com/qoobaa/sqlite3/network":finished previous to me even putting this up :)
