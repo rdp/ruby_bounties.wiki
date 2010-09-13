@@ -19,3 +19,9 @@ Currently the 1.9 branch uses a slightly more "RAM friendly" block size of 2K.  
 Difficulty: medium
 Amount:
 $100 rogerdpack
+
+h3. create a JIT interpreter for Ruby
+
+One that totally rocks, a la ludicrous.
+Amount:
+$1000 rogerdpack
