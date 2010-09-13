@@ -369,3 +369,9 @@ h3. django for mirah
 as described :))
 
 $500 rdp
+
+h3. django for ruby
+
+as described  (full...)
+
+$500 rdp
