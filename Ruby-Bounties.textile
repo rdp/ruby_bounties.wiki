@@ -133,7 +133,7 @@ Fully featured, of course :)
 
 $100 rdp
 
-h3. "insta duby" for jruby
+h3. "insta duby" for jruby (or "insta ruby -> java")
 
 Provide ability to have code like
 
@@ -169,11 +169,11 @@ $50
 
 h3. ripper
 
-package "ripper" into a gem
+package "ripper" into a gem (currently it's 1.9 only)
 
 $50 rdp
 
-h3. Python's multi-process for ruby
+h3. Python's multi-process but for ruby
 
 Implement a POSIX compatible gem that allows for the standard threading API's to be used multi process.
 ex something like:
