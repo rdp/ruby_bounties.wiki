@@ -75,13 +75,15 @@ This one would basically be @klass.inline!@ which would redefine methods to suck
 
 Amount: $200 rdp
 
+hint: one possibility: change all local variable names to have a custom prefix, and put them in a block of some type.  An example might be: @terminator_1=true;while(terminator_1); terminator_1 = false; << old method>>; end@ and change return's to break's
+
 h3. Update YARD to have searchable method and class lists.
 
 Currently the hanna RDOC template allows you to search via method name, which is quite useful.  Implement this searchability into the YARD output template, also for classes.
 
 amount: $50
 
-h3. update hanna to have searchable class names.
+h3. update hanna template to have searchable class names.
 
 see "this ticket":http://github.com/mislav/hanna/issues/#issue/10
 
