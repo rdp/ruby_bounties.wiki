@@ -127,3 +127,10 @@ h3. Redcar debugger
 create an extension for the redcar editor that allows for step through ruby debugging (with local variables, stacktrace for current thread).
 
 $125
+
+h3. WebMe templates
+
+Ten bucks for any kick-ass templates for <a href="http://proutils.github.com/webme">WebMe</a>.
+See <a href="http://wiki.github.com/proutils/webme/bounties">MebMe's Bounties Page</a>.
+
+$10
