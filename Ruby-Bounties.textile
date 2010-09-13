@@ -268,12 +268,12 @@ h3. A python-like loader for Ruby.
 In a bit of Python envy, Python puts each file as a separate namespace, so that it doesn't by default add any classes to the global namespace, they're instead associated with a filename, really.  Implement something like that for ruby (active_support, for example, is a loader like this).
 
 <pre>
-use_singleton IO.method(:select)
-IO = BuiltIn::IO
+use(:IO) # makes available IO as  ::IO
+use_singleton(:IO, :select) # select now calls into this.
 import('lib/some_class', :SomeClass)
-import('lib/some_class') # brings in all classes defined in that file.
+import('lib/some_class') # brings in all classes newly defined in that file.
 </pre>
-Something like that.
+Something similar to that.
 
 $150 rdp
 
