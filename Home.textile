@@ -41,25 +41,21 @@ Amount: $100
 
 h3. Create a "method saver" for 1.9
 
-Currently you can't get the original ruby for a method, in 1.9.  This project would pre-parse ruby files and save away the methods, ex:
+Currently you can't get the original ruby source for a method in 1.9.  This project would parse ruby files and extract methods and blocks, 
 
 file.rb:
 <pre><code>class A
  def go
    32
+   33.times {}
  end
 </code></pre>
  becomes
 <pre><code>class A
  def go
   return 32
-  "def go\n  32\n end"
  end
-</code></pre>
-or
-<pre><code>class A
- @@__go_source =   "def go\n 32\n end"
- def go
-  32
- end
-</code></pre>
+method_line_ 1= "def go\n  32\n end" # some kind of comment here
+block_line_2 = "{}"
+
+thus allowing you to use source_location to easily parse it.
