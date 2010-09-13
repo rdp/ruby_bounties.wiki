@@ -182,7 +182,7 @@ a = SharedString.new(10000) # size 10000
 a.set(Marshal.dump [1,2,3])
 </pre>
 
-Suggestion: package the apache APR.  Also don't have to worry about windows here (windows can just use normal threads).
+Suggestion: package the apache APR which does things like this (or boost, I suppose).  Also don't have to worry about windows here (windows can just use normal threads).  ffi might work there as an easier wrapper.
 
 $200 rdp
 
@@ -270,7 +270,8 @@ In a bit of Python envy, Python puts each file as a separate namespace, so that 
 <pre>
 use_singleton IO.method(:select)
 IO = BuiltIn::IO
-import('lib/some_class' :SomeClass)
+import('lib/some_class', :SomeClass)
+import('lib/some_class') # brings in all classes defined in that file.
 </pre>
 Something like that.
 
