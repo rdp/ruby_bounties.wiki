@@ -239,6 +239,8 @@ As stated (ffi), good enough to work with rails, compatible with recent versions
 
 $100 rdp
 
+Some work has been "http://github.com/qoobaa/sqlite3/network":started previous to me even putting this up
+
 h3(#libevent). A libevent wrapper
 
 requirement: be as fast as eventmachine.  That means that you'll probably need to do the socket opening and closing in C.  Only need TCP sockets.  Should be 1.9 compatible with rb_thread_blocking_region.
