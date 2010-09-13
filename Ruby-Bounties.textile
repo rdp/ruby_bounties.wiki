@@ -17,10 +17,10 @@ Sergio Arbeo spent last summer working on a pure Java version of Nokogiri. Nokog
 $50 headius
 -+$25 rdp-
 -+$100 dje-
-+$50 Serabe
-+$25 tarcieri
 -+$200 tenderlove-
 -+$200 flavorjones-
++$50 Serabe
++$25 tarcieri
 
 some work has been "started":http://github.com/rdp/ruby_bounties/issues#issue/2
 looks like it has been "completed":http://groups.google.com/group/nokogiri-talk/browse_thread/thread/429cb1fa0b27579c
