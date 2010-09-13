@@ -328,3 +328,7 @@ hints: the InnoSetup of rubyInstaller, or the ruby-ified setup of "http://www.os
 $100 rdp
 
 h3. Github wiki
+
+Create some way to have a git-ified wiki that can be forked, etc.  Integration with github "somehow" might be nice.
+
+$100 rdp
