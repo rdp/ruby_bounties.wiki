@@ -149,7 +149,6 @@ There is a very early project at <a href="http://github.com/wmeissner/jruby-cext
 
 $50 headius
 +$25 rdp
-+$50 Serabe
 
 h3. Nokogiri pure-Java version for JRuby
 
@@ -159,6 +158,7 @@ Sergio Arbeo spent last summer working on a pure Java version of Nokogiri. Nokog
 
 $50 headius
 +$25 rdp
++$50 Serabe
 
 h3. java inline for MRI
 
