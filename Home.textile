@@ -22,11 +22,44 @@ $100 rogerdpack
 
 h3. create a JIT interpreter for Ruby
 
-One that totally rocks, a la ludicrous.
+One that totally rocks, a la ludicrous (with backtraces and everything).  Could be with jruby, Rubinius, whatever, as long as it runs at near native speed, and is rails compatible.
+
+Note: you can assume that at some point the users call a "concretize" method, and after that point they will no longer be defining methods which override previously defined methods of the same name.  That much you can assume.
+
 Amount:
-$1000 rogerdpack
+$1500 rogerdpack
 
 h3. patch rubygems to hint on mispellation.
 
 If I type in gem install RubyLexer and it errs, could it not search for and give me a hint "rubylexer"?
 Amount: $50
+
+h3. Create a decompiler for YARV bytecode.
+
+Currently you can look at the "bytecode":http://wiki.github.com/rogerdpack/ruby_code_tutorials/rubyvm for ruby methods, but not translate it back to Ruby code that generated (or that is equivalent to it).
+Amount: $100
+
+h3. Create a "method saver" for 1.9
+
+Currently you can't get the original ruby for a method, in 1.9.  This project would pre-parse ruby files and save away the methods, ex:
+
+file.rb:
+<pre><code>class A
+ def go
+   32
+ end
+</code></pre>
+ becomes
+<pre><code>class A
+ def go
+  return 32
+  "def go\n  32\n end"
+ end
+</code></pre>
+or
+<pre><code>class A
+ @@__go_source =   "def go\n 32\n end"
+ def go
+  32
+ end
+</code></pre>
