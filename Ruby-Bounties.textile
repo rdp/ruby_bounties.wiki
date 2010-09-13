@@ -87,7 +87,7 @@ GC: test if "this patch":http://redmine.ruby-lang.org/issues/show/641 makes the 
 
 $25 rdp
 
-GC::Profiler add a "new method":http://redmine.ruby-lang.org/issues/show/2480
+-GC::Profiler add a "new method":http://redmine.ruby-lang.org/issues/show/2480- (Patch accepted 03/04/2010 02:19 PM)
 
 $25 rdp
 
