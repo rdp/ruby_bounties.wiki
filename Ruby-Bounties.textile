@@ -116,6 +116,8 @@ h3. JRuby C Extension Support
 
 There is a very early project at <a href="http://github.com/wmeissner/jruby-cext">http://github.com/wmeissner/jruby-cext</a> to produce a C extension API for JRuby. Although JRuby has access to Java libraries and supports FFI, at times you simply just need a nice C API to hook into. This project needs help from C hackers interested in getting the "safe" parts of the Ruby C API functioning on JRuby. The JRuby core team will provide support and guidance.
 
+This is now a RSoC project by "Tim Felgentreff":http://github.com/timfel.
+
 $50 headius
 $25 rdp
 
