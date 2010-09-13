@@ -132,3 +132,10 @@ h3. Patch to REE
 Patch the latest REE (187) to include this GCD "patch":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/15114
 
 $20
+
+h3. Make a ruby pre-processor that can rewrite easily, a la
+
+@n.times { a = something}@
+
+can be rewritten to @a = 0; while(a < 1000); a_internal = something; ; end@ (that's faster)
+But it needs to be able to handle arbitrary expressions.
