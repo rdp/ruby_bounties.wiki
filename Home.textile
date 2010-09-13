@@ -1,4 +1,4 @@
-Welcome to the ruby_bounties wiki!
+Welcome to the ruby_bounties wiki list!
 
 This is a list of projects that want to get done, but with a cash reward.  Place here any projects you wish to put a bounty on, in case someone out there would like to work on them but wouldn't be motivated enough without a little cash reward.  If there's one you're interested in that's already listed, feel free to list yourself as a contributor with an amount (like +$amount github_user_name).
 
