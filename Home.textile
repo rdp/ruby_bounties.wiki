@@ -6,16 +6,16 @@ Note that users can also submit these ideas as Google Summer of Code projects, i
 
 h3. MRI Half threaded GC
 
-Currently MRI's GC stops the interpreter dead in its tracks.  There is probably a way to run the "sweep phase in parallel":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/24229 with the rest of the interpreter.  Implement it, get it accepted into core, or at least make a reasonable attempt.  Or you could implement the "boehm gc":http://www.hpl.hp.com/personal/Hans_Boehm/gc with some difficulty--not actually sure if boehm would be faster than a home-brew equivalent or not.
+Currently MRI's GC stops the interpreter dead in its tracks.  There is probably a way to run the "sweep phase in parallel":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/24229 with the rest of the interpreter.  Implement it, get it accepted into core, or at least make a reasonable attempt.  Or you could implement the "boehm gc":http://www.hpl.hp.com/personal/Hans_Boehm/gc with some difficulty--not actually sure if boehm would be faster than a home-brew attempt or not.
 
-Sell off criteria:  should show faster ruby benchmark times if run on a dual-core machine, and implement the above.
+Sell off criteria:  should show faster ruby benchmark times if run on a dual-core machine, implement the above, submit patch to core.
 
 Amount: 
 $350 rogerdpack
 
 h3. implement 2K block size for the GC in the 1.8.x branch
 
-Currently the 1.9 branch uses a slightly more "RAM friendly" block size of 2K.  This project would backport that to the 1.8.x branch, and submit a patch to core.
+Currently the 1.9 branch uses a slightly more "RAM friendly" heap block sizes of 2K.  This project would backport that to the 1.8.x branch, and submit a patch to core.
 Difficulty: medium
 Amount:
 $100 rogerdpack
@@ -25,6 +25,10 @@ h3. create a JIT interpreter for Ruby
 One that totally rocks, a la ludicrous (with backtraces and everything).  Could be with jruby, Rubinius, whatever, as long as it runs at near native speed, and is rails compatible.
 
 Note: you can assume that at some point the users call a "concretize" method, and after that point they will no longer be defining methods which override previously defined methods of the same name.  That much you can assume.
+
+You can also have "lesser" backtraces, a la c-style backtraces or what not, if that's useful [it needs *something* to be able to backtrace it!]
+
+Needs to blow 1.9 out of the water speed wise and run rails much faster.
 
 Amount:
 $1500 rogerdpack
@@ -39,7 +43,7 @@ h3. Create a decompiler for YARV bytecode.
 Currently you can look at the "bytecode":http://wiki.github.com/rogerdpack/ruby_code_tutorials/rubyvm for ruby methods, but not translate it back to Ruby code that generated (or that is equivalent to it).
 Amount: $100
 
-h3. Create a "method saver" for 1.9
+h3. Create a "method regurgitator" for 1.9
 
 Currently you can't get the original ruby source for a method in 1.9.  This project would parse ruby files and extract methods and blocks, 
 
@@ -58,4 +62,4 @@ file.rb:
 method_line_ 1= "def go\n  32\n end" # some kind of comment here
 block_line_2 = "{}"
 
-thus allowing you to use source_location to easily parse it.
+thus allowing you to use source_location to easily parse it.  Hint: 
