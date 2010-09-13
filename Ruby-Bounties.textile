@@ -310,3 +310,10 @@ And has administrative options including:
             - remind intended recipients periodically if the file has not been accessed at least once.
 
 Price negotiable, intended for GPL release.
+
+h3. implement a rails plugin (rails 3) that coordinates among DB requests such that it makes them faster.
+
+See "here":http://www.igvita.com/2010/06/07/rails-performance-needs-an-overhaul/#comments (my posts) for the description.
+I would implement it like an interceptor of queries, using some queueing system (either thread or fibered).  Probably threaded.
+
+$150 rdp
