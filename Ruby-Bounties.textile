@@ -85,14 +85,16 @@ $25 rdp
 
 truly fix "ascii slowdown":http://redmine.ruby-lang.org/issues/show/1332 in doze $100 rdp
 
-h3. Make a ruby pre-processor that can rewrite elegantly the following:
+h3. -Make a ruby pre-processor that can rewrite elegantly the following:-
 
 @n.times { a = something}@
 
 can be rewritten to @a = 0; while(a < 1000); a_internal = something; ; end@ (that's faster)
 But it needs to be able to handle arbitrary expressions/regex, etc.
 
-$40 (rdp)
+-$40 (rdp)-
+
+completed by "rubymacros":http://github.com/coatl/rubymacros
 
 h3. mod_rails with jruby
 
