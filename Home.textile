@@ -100,3 +100,7 @@ h3. bring ruby2cext up to 1.9 spec
 It needs some serious love.  Bring it up to 1.9 spec for normal code...including plugins.
 
 $500
+
+h3. fix some ruby2cext bugs
+
+$50 a piece. "1":http://github.com/rdp/ruby2cext/issues#issue/1 "2":http://github.com/rdp/ruby2cext/issues#issue/2
