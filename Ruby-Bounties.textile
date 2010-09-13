@@ -253,3 +253,7 @@ h3. ffi sqlite3 driver
 As stated, good enough to work with rails.
 
 $100 rdp
+
+h3#libevent A libevent wrapper for ruby that's as fast as as eventmachine (only need TCP sockets, really).
+
+$100 rdp
