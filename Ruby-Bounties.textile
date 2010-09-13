@@ -417,10 +417,12 @@ Rush looks cool, but I'm looking for something that's as easy as
 ...
 >> ls | grep a
 ...
->> !for line in `ls | grep a` do puts line; end
+>> {for line in `ls | grep a` do puts line} # adds ends for me
 ...
+>> **/*.class{.each{|f| p f}} # => org/abc/def
+
 </pre>
 
-with working history
+with working history et al.  It's like erb...
 
 $400 rdp
