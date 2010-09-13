@@ -121,3 +121,9 @@ a = Boost::Regex.new(/abc/i)
 </code></pre>
 
 $95
+
+h3. Redcar debugger
+
+create an extension for the redcar editor that allows for step through ruby debugging (with local variables, stacktrace for current thread).
+
+$125
