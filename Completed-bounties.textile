@@ -78,3 +78,13 @@ Something that can package up a ruby installation and make it fit for windows co
 hints: the InnoSetup of rubyInstaller, or the ruby-ified setup of "http://www.osk.3web.ne.jp/~nyasu/vruby/vrproject-e.html":visualuruby
 
 appears that there are indeed "options":http://wiki.github.com/rdp/ruby_tutorials_core/ruby-talk-faq#ruby_to_exe
+
+
+h3. "endless" Ruby
+
+In a bit of python envy, some people wish that "end" and "}" (when not used) could be optional.
+Create a gem that allows ruby files formatted thus to work.
+Ideas: caleb's "endless":http://www.pubbs.net/200905/ruby/129030-ann-endless-ruby-002.html merged with polyglot.
+Maybe leverage 1.9's "-w" which tells you when it looks like one is missing?
+
+completed by http://github.com/michaeledgar/seamless ($50)
