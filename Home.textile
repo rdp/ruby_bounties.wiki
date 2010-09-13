@@ -77,7 +77,7 @@ h3. Update YARD to have searchable method and class lists.
 
 Currently the hanna RDOC template allows you to search via method name, which is quite useful.  Implement this searchability into the YARD output template, also for classes.
 
-amount: $100
+amount: $50
 
 h3. update hanna to have searchable class names.
 
