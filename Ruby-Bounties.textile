@@ -366,3 +366,9 @@ h3. InnoSetup replacement written in Ruby
 should allow for installation, registry et al
 
 $300 rdp
+
+h3. redcar web distro
+
+use rawr to bundle up redcar such that people can use it online some how, no install required.
+
+$100 rdp
