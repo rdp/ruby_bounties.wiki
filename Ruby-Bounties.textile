@@ -15,7 +15,8 @@ Sell off criteria:  should show faster ruby benchmark times if run on a dual-cor
 Boehm might work.
 
 Amount: 
-$350 rdp
+$350 rdp threaded
+$450 rdp boehm
 
 
 h3. implement 2K block size for the GC in the 1.8.x branch
