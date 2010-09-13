@@ -205,3 +205,11 @@ a.set(Marshal.dump [1,2,3])
 Suggestion: package the apache APR.  Also don't have to worry about windows here (windows can just use normal threads).
 
 $200 rdp
+
+h3. ffi win32console
+
+Your quest: port "win32console":http://github.com/luislavena/win32console to jruby (et al) by making it ffi compatible.
+
+possible solution: "ffi inliner":http://github.com/remogatto/ffi-inliner
+
+$75 rdp
