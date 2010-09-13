@@ -15,7 +15,7 @@ Sergio Arbeo spent last summer working on a pure Java version of Nokogiri. Nokog
 <a href="http://www.serabe.com/2009/12/31/helping-nokogiri-take-ii">Sergio needs help finishing Nokogiri-Java</a>. Many JRuby users would be very happy to see this happen.
 
 $50 headius
-+$25 rdp
+-+$25 rdp-
 +$50 Serabe
 +$100 dje
 +$25 tarcieri
@@ -23,6 +23,7 @@ $50 headius
 +$200 flavorjones
 
 some work has been "started":http://github.com/rdp/ruby_bounties/issues#issue/2
+looks like it has been "completed":http://groups.google.com/group/nokogiri-talk/browse_thread/thread/429cb1fa0b27579c
 
 h3. MRI Half threaded GC (or Boehm)
 
