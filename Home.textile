@@ -1,5 +1,1 @@
-Welcome to a list of open source bounties for ruby development!
-
-Feel free to work on one, add a new one, or make a note that you'll chip in :)
-
-See index on right
+Please see [[Ruby Bounties]]
