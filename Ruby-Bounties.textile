@@ -57,9 +57,7 @@ h3. Method inliner
 
 This one would basically be @klass.inline!@ which would redefine methods within the class to suck in other existing methods of the class and place them inline.  It should work with return's, too, and speedup well.  Theroetically such a tool could be used to "inline methods" before c_ifying them, etc.
 
-Amount: $100 rdp
-
-hint: one possibility: change all local variable names to have a custom prefix, and put them in a block of some type.  An example might be: @terminator_1=true;while(terminator_1); terminator_1 = false; << old method>>; end@ and change return's to break's
+This is basically done (see coatl's stuff).
 
 h3. update hanna template to have searchable class names.
 
@@ -73,10 +71,6 @@ It appears that the ruby core's rdocs work great with the rdoc from 2004, but no
 
 Bounty: $100 rdp
 
-h3. update these gems to be ruby 1.9 friendly:
-
-ruby-serialport for windows $40 rdp
-
 h3. Core patches
 
 Come up with patches for a few ruby core items
@@ -89,15 +83,7 @@ GC: test if "this patch":http://redmine.ruby-lang.org/issues/show/641 makes the 
 
 $25 rdp
 
--GC::Profiler add a "new method":http://redmine.ruby-lang.org/issues/show/2480- (Patch accepted 03/04/2010 02:19 PM)
-
-$25 rdp
-
-fix "gethostbyname":http://redmine.ruby-lang.org/issues/show/2319 in doze
-
-$25 rdp
-
-fix "ascii slowdown":http://redmine.ruby-lang.org/issues/show/1332 in doze $100 rdp
+truly fix "ascii slowdown":http://redmine.ruby-lang.org/issues/show/1332 in doze $100 rdp
 
 h3. Make a ruby pre-processor that can rewrite elegantly the following:
 
@@ -119,7 +105,7 @@ make it run with php on nginx (if it can run wsgi why not php--nginx needs a goo
 $75 rdp
 
 
-h3. fix the jruby DB slowdowns sometimes seen.
+h3(#jruby_slowdown). fix the jruby DB slowdowns sometimes seen.
 
 http://blog.pluron.com/2009/05/ruby-19-performance.html
 
