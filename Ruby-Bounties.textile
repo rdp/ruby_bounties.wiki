@@ -426,3 +426,11 @@ Rush looks cool, but I'm looking for something that's as easy as
 with working history et al.  It's like erb...
 
 $400 rdp
+
+h3. Ruby to edit the DOM on a web page.
+
+See http://www.ruby-forum.com/topic/218211
+
+Basically, the goal would be to be able to use ruby (and not .net) to edit the DOM on a web page intuitively.
+
+$300 rdp
