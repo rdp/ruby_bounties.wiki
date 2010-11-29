@@ -434,3 +434,9 @@ See http://www.ruby-forum.com/topic/218211
 Basically, the goal would be to be able to use ruby (and not .net) to edit the DOM on a web page intuitively.
 
 $300 rdp
+
+h3. new redcar plugin: "warn" on syntax errors.
+
+See https://github.com/redcar/redcar/wiki/WishList new plugins list.
+
+$100 rdp
