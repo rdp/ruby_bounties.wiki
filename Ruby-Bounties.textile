@@ -244,6 +244,8 @@ So basically the same thing as currently, except that the up arrow reveals multi
 
 $100 rdp
 
+Apparently this project is close: http://github.com/cldwalker/ripl
+
 h3(#libevent). A libevent wrapper
 
 requirement: be as fast as eventmachine.  That means that you'll probably need to do the socket opening and closing in C.  Only need TCP sockets.  Should be 1.9 compatible with rb_thread_blocking_region.
