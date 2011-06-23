@@ -8,6 +8,14 @@ Note that users can also submit these ideas as Google Summer of Code projects, i
 
 Also note the existence of "this unrelated site":http://nextsprocket.com that has a more formal process, and a few other projects (and also takes a 3% cut of the profits, so take it as it comes).
 
+Please add new projects to the top.
+
+h3. JIT for KRI
+
+Currently 1.9 has a fast byte-code interpreter.  This project would convert 1.9 KRI bytecode into machine code, using llvm et al.  Should be pretty feature complete.
+
+$350 rdp
+
 h3. MRI Half threaded GC (or Boehm)
 
 Currently MRI's GC stops the interpreter dead in its tracks.  There is probably a way to run the "sweep phase in parallel":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-core/24229 with the rest of the interpreter.  Implement it, get it accepted into core, or at least make a reasonable attempt.  Or you could implement the "boehm gc":http://www.hpl.hp.com/personal/Hans_Boehm/gc with some difficulty--not actually sure if boehm would be faster than a home-brew attempt or not.
