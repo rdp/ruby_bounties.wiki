@@ -10,7 +10,7 @@ Also note the existence of "this unrelated site":http://nextsprocket.com that ha
 
 Please add new projects to the top.
 
-h3. JIT for KRI
+h3. JIT for KRI <a name="jit"></a>
 
 Currently 1.9 has a fast byte-code interpreter.  This project would convert 1.9 KRI bytecode into machine code, using llvm et al.  Should be pretty feature complete.
 
