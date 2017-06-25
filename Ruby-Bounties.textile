@@ -8,12 +8,6 @@ Note that users can also submit these ideas as Google Summer of Code projects, i
 
 Please add new projects to the top.
 
-h3. Update rc_rails (resources_controller) gem to Rails 5.1 compatibillity
-
-One of my favourite and most used gems is not yet rails 5.1 compatible. Please see this GitHub issue for more details "ianwhite/resources_controller#12":https://github.com/ianwhite/resources_controller/issues/12
-
-$200 jlsync
-
 h3. JIT for KRI <a name="jit"></a>
 
 Currently 1.9 has a fast byte-code interpreter.  This project would convert 1.9 KRI bytecode into machine code, using llvm et al.  Should be pretty feature complete.
